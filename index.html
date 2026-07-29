@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lời mời từ ANRÊ PHÚ YÊN</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <ul class="bubbles">
+        <li></li><li></li><li></li><li></li><li></li>
+        <li></li><li></li><li></li><li></li><li></li>
+    </ul>
+
+    
+    <div class="card" id="welcome-screen">
+        <h1 class="title">Chào mừng bạn đến với <br><span>ANRÊ PHÚ YÊN</span></h1>
+        <p class="subtitle">Bạn đã sẵn sàng chưa?</p>
+        <div class="button-group">
+            <button class="btn btn-primary" onclick="showInvite()">Sẵn sàng</button>
+            <button class="btn btn-secondary" onclick="showInvite()">Chưa... bao giờ không sẵn sàng</button>
+        </div>
+    </div>
+
+    
+    <div class="card hidden" id="invite-screen">
+        <h1 class="title">Thân Mời!</h1>
+        <p class="invite-text">
+            Chào mừng <strong>Phêrô Trần Hữu Hải Đăng</strong> của gia đình <strong>ANRÊ PHÚ YÊN</strong>. <br>
+            Cùng đến chung vui, chia sẻ những khoảnh khắc đã qua trong buổi Meeting của APY sắp tới nhá!
+        </p>
+        <div class="details">
+            <p>🕒 <strong>Thời gian:</strong> 19h00 Chúa Nhật, ngày 02/08/2026</p>
+            <p>📍 <strong>Địa điểm:</strong> Sân nhà Quang Vinh</p>
+        </div>
+        <p class="footer-text">💜Sự có mặt của bạn là niềm vui lớn nhất của APY💜</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
